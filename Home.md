@@ -4,6 +4,6 @@ Our mission is to create an app that can help people with ADHD overcome their st
 
 Our FigJam link with research and Timeline: https://www.figma.com/file/PpA6xSFAKHf8Iua1vzR212/TrackStacks-FigJam?node-id=0%3A1
 
-Our Figma page with our design prototypes: https://www.figma.com/file/BqDk453YMOXXBBM5J8LaXE/TrackStacks-App-Design?node-id=0%3A1
+Our Figma page with our design prototypes: https://www.figma.com/file/KY3niYbmeL6LBgfZxt2SnY/TrackStacks-App-Design?node-id=149%3A5
 
 Trello: https://trello.com/invite/b/P0UMkqPG/68e968433727bd6f715e6a4f1d037cd9/trackstacks-dev
