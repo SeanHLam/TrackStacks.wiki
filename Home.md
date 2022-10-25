@@ -12,3 +12,5 @@ Backup Plans and Communication Templates: https://docs.google.com/document/d/1kf
 
 Hifi:
 https://www.figma.com/file/aytEvRXmlqGJ32EeKShim4/High-Fidelity-Prototype?node-id=149%3A5
+
+[screenshots] [description] [logo]
