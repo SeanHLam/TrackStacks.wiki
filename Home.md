@@ -13,7 +13,7 @@ Backup Plans and Communication Templates: https://docs.google.com/document/d/1kf
 Hifi:
 https://www.figma.com/file/aytEvRXmlqGJ32EeKShim4/High-Fidelity-Prototype?node-id=149%3A5
 
-Wiki Page: https://github.com/SeanHLam/TrackStacksServer
+Server repo: https://github.com/SeanHLam/TrackStacksServer
 
  
 TrackStacks is an app that helps users stay motivated through a points and rewards system. Our start came from wanting to help people with ADHD focus on completing their daily tasks. TrackStacks aims to help people focus through fun interactions and unique design. 
